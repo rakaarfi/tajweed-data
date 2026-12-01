@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it as below and attribute
+  cpfair/quran-tajweed (CC BY 4.0) as the base annotation source.
+title: Tajweed Data
+authors:
+  - family-names: Arfinarendra
+    given-names: Raka
+type: dataset
+version: 0.1.0
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/rakaarfi/tajweed-data"
+abstract: >-
+  Open per-rule tajweed index of all 6,236 Quran verses across 22 classes,
+  derived from the cpfair/quran-tajweed lineage (CC BY 4.0) with fixes and
+  text-derived classes, cross-validated against the Quran Foundation API
+  (14 rules, Jaccard 1.000), including the 713-site ya-nida misclassification
+  research and its correction lists.

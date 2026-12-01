@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "hamzat_wasl": {
+      "occurrences": 13252,
+      "verses": 4749
+    },
+    "mad_tabii": {
+      "occurrences": 9028,
+      "verses": 4160
+    },
+    "izhar_syafawi": {
+      "occurrences": 6154,
+      "verses": 3072
+    },
+    "lam_qamariyyah_text": {
+      "occurrences": 5389,
+      "verses": 3247
+    },
+    "ikhfa_haqiqi": {
+      "occurrences": 5301,
+      "verses": 2994
+    },
+    "ghunnah": {
+      "occurrences": 4946,
+      "verses": 3104
+    },
+    "mad_aridh_lissukun": {
+      "occurrences": 4543,
+      "verses": 4543
+    },
+    "lam_syamsiyyah_text": {
+      "occurrences": 4034,
+      "verses": 2608
+    },
+    "idgham_bighunnah": {
+      "occurrences": 3933,
+      "verses": 2510
+    },
+    "qalqalah_sughra": {
+      "occurrences": 3667,
+      "verses": 2520
+    },
+    "mad_jaiz_munfashil": {
+      "occurrences": 3203,
+      "verses": 2135
+    },
+    "izhar_halqi": {
+      "occurrences": 3001,
+      "verses": 2045
+    },
+    "lam_syamsiyyah": {
+      "occurrences": 2733,
+      "verses": 2013
+    },
+    "lam_syamsiyyah_geminate": {
+      "occurrences": 2572,
+      "verses": 1758
+    },
+    "mad_wajib_muttashil": {
+      "occurrences": 1966,
+      "verses": 1486
+    },
+    "idgham_bilaghunnah": {
+      "occurrences": 1035,
+      "verses": 905
+    },
+    "idgham_syafawi": {
+      "occurrences": 832,
+      "verses": 718
+    },
+    "iqlab": {
+      "occurrences": 562,
+      "verses": 506
+    },
+    "ikhfa_syafawi": {
+      "occurrences": 496,
+      "verses": 453
+    },
+    "qalqalah_kubra": {
+      "occurrences": 167,
+      "verses": 164
+    },
+    "mad_lazim": {
+      "occurrences": 148,
+      "verses": 128
+    },
+    "idgham_mutajanisain": {
+      "occurrences": 58,
+      "verses": 56
+    },
+    "idgham_mutaqaribain": {
+      "occurrences": 13,
+      "verses": 13
+    }
+  },
+  "fixedHa": 31,
+  "anchored": 44056,
+  "unanchored": 11827,
+  "anomalies": 0,
+  "validation": [
+    {
+      "rule": "qalqalah_kubra",
+      "release": 164,
+      "qf": 742,
+      "jaccard": 0.1828
+    },
+    {
+      "rule": "lam_syamsiyyah",
+      "release": 2608,
+      "qf": 1956,
+      "jaccard": 0.7354
+    },
+    {
+      "rule": "qalqalah_sughra",
+      "release": 2520,
+      "qf": 2146,
+      "jaccard": 0.8428
+    },
+    {
+      "rule": "lam_qamariyyah",
+      "release": 3247,
+      "qf": 3673,
+      "jaccard": 0.8815
+    },
+    {
+      "rule": "lam_syamsiyyah",
+      "release": 2013,
+      "qf": 1956,
+      "jaccard": 0.9717
+    },
+    {
+      "rule": "lam_syamsiyyah_geminate",
+      "release": 1758,
+      "qf": 1714,
+      "jaccard": 0.975
+    },
+    {
+      "rule": "mad_jaiz_munfashil",
+      "release": 2135,
+      "qf": 2140,
+      "jaccard": 0.9939
+    },
+    {
+      "rule": "mad_wajib_muttashil",
+      "release": 1486,
+      "qf": 1494,
+      "jaccard": 0.9946
+    },
+    {
+      "rule": "ghunnah",
+      "release": 3104,
+      "qf": 3099,
+      "jaccard": 0.9984
+    },
+    {
+      "rule": "hamzat_wasl",
+      "release": 4749,
+      "qf": 4749,
+      "jaccard": 1
+    },
+    {
+      "rule": "mad_tabii",
+      "release": 4160,
+      "qf": 4160,
+      "jaccard": 1
+    },
+    {
+      "rule": "mad_aridh_lissukun",
+      "release": 4543,
+      "qf": 4543,
+      "jaccard": 1
+    },
+    {
+      "rule": "izhar_syafawi",
+      "release": 3072,
+      "qf": 3072,
+      "jaccard": 1
+    },
+    {
+      "rule": "mad_lazim",
+      "release": 128,
+      "qf": 128,
+      "jaccard": 1
+    },
+    {
+      "rule": "izhar_halqi",
+      "release": 2045,
+      "qf": 2045,
+      "jaccard": 1
+    },
+    {
+      "rule": "idgham_bilaghunnah",
+      "release": 905,
+      "qf": 905,
+      "jaccard": 1
+    },
+    {
+      "rule": "ikhfa_haqiqi",
+      "release": 2994,
+      "qf": 2994,
+      "jaccard": 1
+    },
+    {
+      "rule": "idgham_bighunnah",
+      "release": 2510,
+      "qf": 2510,
+      "jaccard": 1
+    },
+    {
+      "rule": "ikhfa_syafawi",
+      "release": 453,
+      "qf": 453,
+      "jaccard": 1
+    },
+    {
+      "rule": "idgham_syafawi",
+      "release": 718,
+      "qf": 718,
+      "jaccard": 1
+    },
+    {
+      "rule": "iqlab",
+      "release": 506,
+      "qf": 506,
+      "jaccard": 1
+    },
+    {
+      "rule": "idgham_mutajanisain",
+      "release": 56,
+      "qf": 56,
+      "jaccard": 1
+    },
+    {
+      "rule": "idgham_mutaqaribain",
+      "release": 13,
+      "qf": 13,
+      "jaccard": 1
+    }
+  ]
+}
