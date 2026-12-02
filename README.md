@@ -77,7 +77,7 @@ The script is zero-dependency Node.js (developed with v22). It is included for t
 
 ## License and attribution
 
-- **Data** (`data/` and the derivations described above): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Base annotation from [cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed) (CC BY 4.0); include that attribution when you use this dataset. Cross-validation reference: Quran Foundation API (not redistributed).
+- **Data** (`data/` and the derivations described above): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Base annotation from [cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed) (CC BY 4.0); include that attribution when you use this dataset. The underlying Uthmani text comes from the [Tanzil.net](https://tanzil.net/download) Uthmani text as distributed with the cpfair project; Tanzil.net terms of use apply to the original text file. Cross-validation reference: Quran Foundation API (not redistributed).
 - **Code** (`scripts/`): MIT, see [LICENSE](LICENSE).
 - If the mad reclassification helps your project, the requested credit format is in `docs/temuan-taksonomi-mad.md`.
 
